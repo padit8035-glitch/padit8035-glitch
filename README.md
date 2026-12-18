@@ -8,7 +8,7 @@ I build focused, practical software — from interactive Web3 web platforms to a
 
 | Repo | What it does | Stack |
 | --- | --- | --- |
-| [blockplain](https://github.com/padit8035-glitch/blockplain) | Interactive Indonesian Web3 & blockchain education platform with a 4-stage academy, risk-free browser wallet & scam simulator, and AI explainer | Next.js, TypeScript, Tailwind, Framer Motion |
+| [blockplain](https://github.com/padit8035-glitch/blockplain) | Interactive Indonesian Web3 & blockchain education platform with a 4-stage academy, risk-free browser wallet & scam simulator, and AI explainer ([live site](https://padit8035-glitch.github.io/blockplain/)) | Next.js, TypeScript, Tailwind, Framer Motion |
 | [hermes-wallet-tracker](https://github.com/padit8035-glitch/hermes-wallet-tracker) | Multi-wallet on-chain monitor: polls trades and ERC20 transfers, queues alerts for Telegram delivery | Python, EVM RPC, Telegram |
 | [tele-snipe-sui](https://github.com/padit8035-glitch/tele-snipe-sui) | Telegram bot that watches X accounts and project sites for new SUI/EVM/SOL contract addresses and alerts per project | TypeScript, grammy, SQLite |
 | [token-radar](https://github.com/padit8035-glitch/token-radar) | Pre-token protocol valuation radar ranking DeFi projects by implied value from DefiLlama snapshots | TypeScript, DeFi Analytics |
