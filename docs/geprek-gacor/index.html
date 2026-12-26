@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Geprek Gacor • Ayam Geprek & Pesan Antar</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="bag" viewBox="0 0 24 24">
+        <path d="M4 7h16l1 14H3zM8 10V6a4 4 0 0 1 8 0v4" />
+      </symbol>
+      <symbol id="wa" viewBox="0 0 24 24">
+        <path d="M3.6 17A10 10 0 1 1 7 20.6L2 22Z" />
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M7 6q-3 3 2 8t8 2q1-2 0-2l-3-1.5-1.5 1.5q-3-1.5-3.5-3.5l1.5-1.6L9 6Z"
+        />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M3 12h18m-8-8 8 8-8 8" />
+      </symbol>
+    </svg>
+    <main id="beranda">
+      <header class="wrap">
+        <a class="logo" href="#beranda"
+          ><svg
+            viewBox="0 0 82 82"
+            width="72"
+            height="72"
+            stroke="#24170e"
+            stroke-width="3.5"
+            stroke-linejoin="round"
+          >
+            <path
+              fill="#ef3120"
+              d="M24 33C-1 17 22 2 29 17 25-2 53-3 46 17 62 0 74 25 48 31M42 58C57 44 74 66 56 75Q44 78 42 58"
+            />
+            <path
+              fill="#fffaf0"
+              d="M6 59Q16 52 15 43C11 12 64 10 64 41Q70 67 40 74 20 78 6 59Z"
+            />
+            <path fill="#ffad14" d="M52 46Q64 35 77 50L63 52Q59 68 52 46Z" />
+            <path
+              stroke-linecap="round"
+              fill="none"
+              d="M33 37l13 4M30 55q6 5 11 0"
+            />
+            <ellipse cx="43" cy="46" rx="2" ry="3" /></svg
+          ><span>GEPREK<br /><b>GACOR</b></span></a
+        >
+        <nav>
+          <a href="#beranda">Beranda</a><a href="#menu">Menu</a
+          ><a href="#antar">Pesan Antar</a><a href="#faq">Tanya Jawab</a>
+        </nav>
+        <button class="red" id="cart">
+          <svg><use href="#bag" /></svg>Keranjang
+          <strong id="count">0</strong></button
+        ><button id="hamb" aria-label="Navigasi">☰</button>
+      </header>
+      <div class="hero">
+        <img id="heroDish" alt="" />
+        <div class="copy" aria-live="polite">
+          <h1>
+            Geprek<svg viewBox="0 0 84 80" aria-hidden="true">
+              <path
+                d="M9 38Q8 23 14 4L20 6 14 39ZM25 47Q43 17 59 12L63 18 30 51ZM39 60Q63 48 80 51L79 58 40 66Z"
+              /></svg
+            ><br /><span id="flavour"></span>
+          </h1>
+          <p id="description"></p>
+          <div class="actions">
+            <button id="quick">
+              <svg><use href="#wa" /></svg> Pesan
+              <span id="cost"></span></button
+            ><a href="#menu"
+              >Lihat menu <svg><use href="#arrow" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="switch">
+          <button id="prev" aria-label="Menu sebelumnya">
+            <svg style="transform: rotate(180deg)">
+              <use href="#arrow" />
+            </svg></button
+          ><button id="next" aria-label="Menu berikutnya">
+            <svg><use href="#arrow" /></svg></button
+          ><b id="page"></b>
+          <div id="dots"></div>
+          04
+        </div>
+      </div>
+    </main>
+    <section class="wrap" id="menu">
+      <div class="row intro">
+        <h2>Menu Geprek</h2>
+        <p>Semua porsi sudah termasuk nasi dan lalapan.</p>
+      </div>
+      <div id="cards"></div>
+    </section>
+    <section class="wrap info">
+      <div id="antar">
+        <h2>PESAN ANTAR</h2>
+        <p>
+          Pilih menu, atur level pedas, lalu isi alamat di keranjang. Kirim
+          pesanan lewat WhatsApp untuk cek ongkir dan waktu tiba.
+        </p>
+        <button class="red" id="delivery">
+          Pesan Sekarang <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+      <div id="faq">
+        <h2>Tanya Jawab</h2>
+        <details>
+          <summary>Bisa pesan tanpa sambal?</summary>
+          Pilih level 0 saat menambahkan menu ke keranjang.
+        </details>
+        <details>
+          <summary>Harga sudah termasuk nasi?</summary>
+          Iya, semua varian sudah termasuk nasi dan lalapan.
+        </details>
+        <details>
+          <summary>Berapa ongkirnya?</summary>
+          Ongkir tergantung lokasi. Admin akan mengonfirmasi jangkauan dan biaya
+          lewat WhatsApp sebelum pesanan diproses.
+        </details>
+      </div>
+    </section>
+    <footer>© Geprek Gacor</footer>
+    <dialog id="modal">
+      <button id="close" aria-label="Tutup">×</button>
+      <div id="content"></div>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>

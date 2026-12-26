@@ -18,6 +18,7 @@ I build focused, practical software — from interactive Web3 web platforms to a
 | [p1-cs-percetakan](https://github.com/padit8035-glitch/p1-cs-percetakan) | Customer-service bot for a printing company: local keyword pricing with no API key, plus an LLM mode with price guardrails | JavaScript, LLM |
 | [p2-quotation-rembo](https://github.com/padit8035-glitch/p2-quotation-rembo) | Quotation calculator for printing jobs: live line-item pricing, order summary, and printable quote | HTML, CSS, JavaScript |
 | [rembo-printing-web](https://github.com/padit8035-glitch/rembo-printing-web) | Responsive landing site for a commercial printing company ([live site](https://rembo-printing-web.vercel.app)) | HTML, CSS, JavaScript |
+| [Geprek Gacor](https://github.com/padit8035-glitch/padit8035-glitch/tree/main/docs/geprek-gacor) | Mobile food ordering demo with spice customization, a persistent cart and WhatsApp message preview | HTML, CSS, JavaScript |
 
 ## Notes on how I build
 
